@@ -1,0 +1,3 @@
+[submodule "Selenium-Python-Framework"]
+	path = Selenium-Python-Framework
+	url = https://github.com/limayeashvini/Selenium-Python-Framework.git
