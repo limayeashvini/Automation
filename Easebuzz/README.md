@@ -3,8 +3,8 @@
 ## 1. Get the code
 
 ```bash
-git clone https://github.com/limayeashvini/Easebuzz.git
-cd Easebuzz
+git clone https://github.com/limayeashvini/Automation.git
+cd Automation/Easebuzz
 ```
 
 ## 2. Setup

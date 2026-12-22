@@ -1,13 +1,12 @@
 # Automation Projects
 
-My test automation projects. Each folder links to its own repository.
+My test automation projects, all in this repository.
 
-| Project | Repository |
+| Project | Folder |
 |---|---|
-| Selenium Python Framework (pytest, Page Object Model) | [Selenium-Python-Framework](https://github.com/limayeashvini/Selenium-Python-Framework) |
-
-Clone everything at once:
+| Easebuzz (API tests with pytest and Postman, Selenium UI tests) | [Easebuzz](./Easebuzz) |
+| Selenium Python Framework (pytest, Page Object Model) | [Selenium-Python-Framework](./Selenium-Python-Framework) |
 
 ```bash
-git clone --recurse-submodules https://github.com/limayeashvini/Automation.git
+git clone https://github.com/limayeashvini/Automation.git
 ```
