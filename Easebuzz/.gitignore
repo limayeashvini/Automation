@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/
+Tasks_1_to_4.pdf
